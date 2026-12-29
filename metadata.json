@@ -1,0 +1,6 @@
+{
+  "name": "SkyStack",
+  "description": "Sleek minimalist arcade block stacking tower game with smooth slicing physics, combo streaks, shifting gradients, haptics, and synthesized sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
